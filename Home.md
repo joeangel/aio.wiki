@@ -12,11 +12,11 @@ nginx will load all files in /usr/local/etc/nginx/servers/.
 
 To have launchd start nginx now and restart at login:
 ```
-  brew services start nginx
+brew services start nginx
 ```
 Or, if you don't want/need a background service you can just run:
 ```
-  nginx  
+nginx  
 ```
 
 WARNING: brew services will fail when run under tmux.
