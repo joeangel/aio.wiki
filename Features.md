@@ -1,4 +1,4 @@
-# Feature
+# Features
 
 - support HTTP2
   - https://simular.co/knowledge/site-build/68-about-http2-and-http11.html
