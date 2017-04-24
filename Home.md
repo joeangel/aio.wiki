@@ -34,3 +34,11 @@ sudo nginx -s stop
 ```
 
 WARNING: brew services will fail when run under tmux.
+
+### Virtual Hosts on nginx (CSC309)
+
+https://gist.github.com/soheilhy/8b94347ff8336d971ad0
+
+### How To Set Up a Node.js Application for Production on Ubuntu 14.04
+
+https://www.digitalocean.com/community/tutorials/how-to-set-up-a-node-js-application-for-production-on-ubuntu-14-04
