@@ -3,6 +3,19 @@
 ## pull/push from multiple remote locations
 http://stackoverflow.com/a/849960
 
+## Install nodejs on Mac
+
+- http://stackoverflow.com/a/35518253
+- [Fixing npm On Mac OS X for Homebrew Users](https://gist.github.com/DanHerbert/9520689)
+
+```
+rm -rf /usr/local/lib/node_modules
+brew uninstall node
+brew install node --without-npm
+echo prefix=~/.npm-packages >> ~/.npmrc
+curl -L https://www.npmjs.com/install.sh | sudo sh
+```
+
 ## Nginx on Mac
 Docroot is: `/usr/local/var/www`
 
