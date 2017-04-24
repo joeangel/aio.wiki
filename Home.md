@@ -45,4 +45,5 @@ https://www.digitalocean.com/community/tutorials/how-to-set-up-a-node-js-applica
 
 ## Pay2Go
 
-http://www.jollen.org/blog/2016/03/security-pay2go.html
+- http://www.jollen.org/blog/2016/03/security-pay2go.html
+- http://blog.jex.tw/
