@@ -47,3 +47,9 @@ https://www.digitalocean.com/community/tutorials/how-to-set-up-a-node-js-applica
 
 - http://www.jollen.org/blog/2016/03/security-pay2go.html
 - http://blog.jex.tw/
+
+## AIO vimrc config
+
+```
+autocmd Filetype javascript setlocal tabstop=2 shiftwidth=2 expandtab "aio
+```
