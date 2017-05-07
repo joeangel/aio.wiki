@@ -53,3 +53,7 @@ https://www.digitalocean.com/community/tutorials/how-to-set-up-a-node-js-applica
 ```
 autocmd Filetype javascript setlocal tabstop=2 shiftwidth=2 expandtab "aio
 ```
+
+## test coverage for asyncawait
+
+https://www.npmjs.com/package/npmtest-asyncawait
