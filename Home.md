@@ -57,3 +57,12 @@ autocmd Filetype javascript setlocal tabstop=2 shiftwidth=2 expandtab "aio
 ## test coverage for asyncawait
 
 https://www.npmjs.com/package/npmtest-asyncawait
+
+## remove CR
+
+ref: https://gist.github.com/joeangel/b6b1e690ecb681d542b3055d449d0b2d
+
+```
+sudo su
+find * -name "*.php" -exec sed -i 's/\r$//g' {} \;
+```
